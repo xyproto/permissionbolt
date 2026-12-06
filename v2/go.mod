@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/xyproto/randomstring v1.2.0 // indirect
+	github.com/xyproto/randomstring v1.2.1 // indirect
 	go.etcd.io/bbolt v1.5.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
